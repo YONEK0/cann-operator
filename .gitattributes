@@ -2,3 +2,5 @@ ConcatD/op_host/* -text
 ConcatD/op_kernel/* -text
 LayerNormV3/op_host/* -text
 LayerNormV3/op_kernel/* -text
+MultilabelMarginLoss/op_host/* -text
+MultilabelMarginLoss/op_kernel/* -text

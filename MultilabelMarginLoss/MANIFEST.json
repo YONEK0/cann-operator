@@ -1,0 +1,50 @@
+{
+  "schema_version": "operator-source-manifest/v1",
+  "operator": "MultilabelMarginLoss",
+  "version": "V59 (R31)",
+  "selection_basis": "Highest observed score among the locally archived, submission-object-bound MultilabelMarginLoss results; historical snapshot only.",
+  "platform_submission_id": 1324899,
+  "platform_submission_object_id": "6af7b02d6bd0f9be378d35f0",
+  "platform_status": "Pass",
+  "platform_score": 36.21,
+  "platform_rank": 148,
+  "snapshot_observed_at": "2026-11-14T00:56:48.415Z",
+  "files": [
+    {
+      "bytes": 1691,
+      "path": "op_host/multilabel_margin_loss_def.cpp",
+      "sha256": "a24cf1d7b0d7194474466732f00224b3500dec659bf517d22f4c813ccd0eacfa"
+    },
+    {
+      "bytes": 1757,
+      "path": "op_host/multilabel_margin_loss_infershape.cpp",
+      "sha256": "8c436eaf1a93e4bbade115df2748d42dfc1f94881c31d12068d4de84f3d52e91"
+    },
+    {
+      "bytes": 11825,
+      "path": "op_host/multilabel_margin_loss_tiling.cpp",
+      "sha256": "abc4f73b2892b8b0f1e799042f918dde42e29f95163c2c8da2befa8fb910dd30"
+    },
+    {
+      "bytes": 5112,
+      "path": "op_kernel/multilabel_margin_loss.cpp",
+      "sha256": "75e92fc9d418e3b555107f02505710ca83e517debd15893f9a2ed62ffc7a23a7"
+    },
+    {
+      "bytes": 99310,
+      "path": "op_kernel/multilabel_margin_loss.h",
+      "sha256": "ebcce28ea302d3c2b31b45b90604f58610ab1cb2e8172e58430d9f74b2e04047"
+    },
+    {
+      "bytes": 426,
+      "path": "op_kernel/multilabel_margin_loss_tiling_data.h",
+      "sha256": "ca7f91054d6d85b66edd9fae282deae2c3c1b068aa583daa8ba415a7298bfcfb"
+    },
+    {
+      "bytes": 1602,
+      "path": "op_kernel/multilabel_margin_loss_tiling_key.h",
+      "sha256": "69a208e5f6352bb6ca400f15c11e687e360f0e48206f15c0dfc4b5e0732ef487"
+    }
+  ],
+  "source_record_sha256": "f903efff5341b02d90ba74060b1cec71609b12f134a3fcd74f9730ea4e22fa68"
+}
