@@ -1,0 +1,48 @@
+{
+  "schema_version": "operator-source-manifest/v1",
+  "operator": "ConcatD",
+  "version": "J98r1",
+  "selection_basis": "Highest observed score among archived, submission-bound platform results at export time; not an assertion of stable superiority on all inputs.",
+  "platform_submission_id": 1324670,
+  "platform_submission_object_id": "6af7a3336bd0f9be37764651",
+  "platform_score": 55.6,
+  "snapshot_observed_at": "2026-11-14T00:00:15.481Z",
+  "files": [
+    {
+      "bytes": 2798,
+      "path": "op_host/concat_d_def.cpp",
+      "sha256": "4231f40043f3eb47d2b76c695e5a1c4126ab30844ca52a78c8ca1c41c6102aaf"
+    },
+    {
+      "bytes": 6649,
+      "path": "op_host/concat_d_infershape.cpp",
+      "sha256": "30cdb05f253cbaa7da758db6bc94d095b9a90b19e53ab88ca17e85960eff26ce"
+    },
+    {
+      "bytes": 38527,
+      "path": "op_host/concat_d_tiling.cpp",
+      "sha256": "2f0488332661b8373c97b06fd8ba1b5ccdb10e5fb3d8f1901f1a986bf82fa620"
+    },
+    {
+      "bytes": 16834,
+      "path": "op_kernel/concat_d.cpp",
+      "sha256": "965d82d923d39fb7dd54bbfd40eba32947d92a228bad8446744c5266ed9f8e9d"
+    },
+    {
+      "bytes": 109081,
+      "path": "op_kernel/concat_d.h",
+      "sha256": "72caba98acbb6de495e820c26b7e9446f922d981f89cf0238332afc2d7b6b544"
+    },
+    {
+      "bytes": 11693,
+      "path": "op_kernel/concat_d_tiling_data.h",
+      "sha256": "53e3c0eadaf261bf4406839b30be281d4deab070eef13a31389b2c1520540938"
+    },
+    {
+      "bytes": 1622,
+      "path": "op_kernel/concat_d_tiling_key.h",
+      "sha256": "8521da23c9d38e47afdb75deffad74c282ceac342620d22bf8fc7f1b675a9bf7"
+    }
+  ],
+  "source_record_sha256": "db47f6902bbf29a0f1ee0731828eed9b59e89eba04543fd856d3133aef028e37"
+}
