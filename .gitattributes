@@ -4,3 +4,5 @@ LayerNormV3/op_host/* -text
 LayerNormV3/op_kernel/* -text
 MultilabelMarginLoss/op_host/* -text
 MultilabelMarginLoss/op_kernel/* -text
+PadV3Grad/op_host/* -text
+PadV3Grad/op_kernel/* -text
