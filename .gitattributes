@@ -6,3 +6,5 @@ MultilabelMarginLoss/op_host/* -text
 MultilabelMarginLoss/op_kernel/* -text
 PadV3Grad/op_host/* -text
 PadV3Grad/op_kernel/* -text
+CTCLossV2/V129/op_host/* -text
+CTCLossV2/V129/op_kernel/* -text

@@ -1,0 +1,54 @@
+{
+  "schema_version": "operator-source-manifest/v1",
+  "operator": "CTCLossV2",
+  "version": "V129",
+  "selection_basis": "Highest saved submission-bound single score among the reviewed archived CTCLossV2 candidates; not a claim of stable superiority across all inputs.",
+  "platform_submission_id": 1313935,
+  "platform_submission_object_id": "6af6d6556bd0f9be37d16c95",
+  "platform_score": 55.5,
+  "platform_rank": 29,
+  "platform_total_teams": 358,
+  "latest_saved_submission_id": 1314229,
+  "latest_saved_score": 53.89,
+  "latest_saved_rank": 35,
+  "latest_saved_snapshot_at": "2026-11-13T09:41:55Z",
+  "source_package": "CTCLossV2-v129-seven-files.zip",
+  "source_package_sha256": "913ab5ae7379725f68d0c40ccae666ec8654a2c45e764ed9c8a552d8e94e3119",
+  "files": [
+    {
+      "bytes": 4240,
+      "path": "op_host/ctc_loss_v2_def.cpp",
+      "sha256": "713dbbd5b180a8f12ed0593c48a348f2a8ef59d9829ce4363d603b056bdcd69f"
+    },
+    {
+      "bytes": 2319,
+      "path": "op_host/ctc_loss_v2_infershape.cpp",
+      "sha256": "b1ccefa526b737924618c795ff4e276806645d3d70f26a22cd26238866579c9f"
+    },
+    {
+      "bytes": 6007,
+      "path": "op_host/ctc_loss_v2_tiling.cpp",
+      "sha256": "c51139e09a35ffd90e8e6d1c30b2b0050f136d80a2af62258c62fd875a867e94"
+    },
+    {
+      "bytes": 1085,
+      "path": "op_kernel/ctc_loss_v2.cpp",
+      "sha256": "b22e7d5dc86e326e3a477c95d7b18d653324e498e1536c88aacf5be7e354f839"
+    },
+    {
+      "bytes": 43902,
+      "path": "op_kernel/ctc_loss_v2.h",
+      "sha256": "963fe66b8e21f533c78b314c67654a4786c965e2f78f50a0f5a030a48729ab18"
+    },
+    {
+      "bytes": 460,
+      "path": "op_kernel/ctc_loss_v2_tiling_data.h",
+      "sha256": "b0c996e28080532692152dd0759e9e0f653f9ea95bf0467736519d6689c0d2a2"
+    },
+    {
+      "bytes": 1329,
+      "path": "op_kernel/ctc_loss_v2_tiling_key.h",
+      "sha256": "048798b7b54536da373bdb22dbe2ee326f2591f600e64a7c38e2eba6f3d2f41a"
+    }
+  ]
+}
