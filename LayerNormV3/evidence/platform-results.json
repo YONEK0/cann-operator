@@ -1,0 +1,130 @@
+{
+  "schema_version": "saved-platform-evidence/v1",
+  "operator": "LayerNormV3",
+  "candidate": "BQ",
+  "problem_id": "6ad9a82a3ff2fef7e80ca549",
+  "records": [
+    {
+      "submission": {
+        "id": 1324157,
+        "object_id": "6af785686bd0f9be374542ad",
+        "acceptance": "confirmed",
+        "attempts": 1,
+        "phase": "terminal_collected_L1_L4_matched",
+        "observed_at": "2026-11-13T21:56:14.185Z"
+      },
+      "audit": {
+        "L1": "matched",
+        "L2": "matched",
+        "L3": "matched",
+        "L4": "matched"
+      },
+      "platform": {
+        "status": "Pass",
+        "terminal": true,
+        "visible_cases": [
+          {
+            "testcase_id": "6ad9a82a3ff2fef7e80ca54e",
+            "time": 4.61,
+            "precision_ratio": 1,
+            "testcase_status": "Pass"
+          },
+          {
+            "testcase_id": "6ad9a82a3ff2fef7e80ca552",
+            "time": 4.6466666666666665,
+            "precision_ratio": 1,
+            "testcase_status": "Pass"
+          },
+          {
+            "testcase_id": "6ad9a82a3ff2fef7e80ca556",
+            "time": 11.65,
+            "precision_ratio": 1,
+            "testcase_status": "Pass"
+          },
+          {
+            "testcase_id": "6ad9a82a3ff2fef7e80ca55a",
+            "time": 4.6033333333333335,
+            "precision_ratio": 1,
+            "testcase_status": "Pass"
+          },
+          {
+            "testcase_id": "6ad9a82a3ff2fef7e80ca55e",
+            "time": 11.83,
+            "precision_ratio": 1,
+            "testcase_status": "Pass"
+          }
+        ]
+      },
+      "ranking": {
+        "binding": "matched",
+        "score": 51.77,
+        "rank": 46,
+        "rank_total": 340,
+        "submission_object_id": "6af785686bd0f9be374542ad",
+        "observed_at": "2026-11-13T21:56:28.04Z"
+      },
+      "source_record_sha256": "e2a0c7cdbef2137915a8cd0d251a7c3bc17fb754e60ce1fe44310d75bcada98e"
+    },
+    {
+      "submission": {
+        "id": 1330239,
+        "object_id": "6af7eeff6bd0f9be3743be22",
+        "acceptance": "confirmed",
+        "attempts": 1,
+        "phase": "terminal_and_ranking_bound",
+        "observed_at": "2026-11-14T05:26:52.382Z"
+      },
+      "audit": {
+        "L1": "matched",
+        "L2": "matched",
+        "L3": "matched",
+        "L4": "matched"
+      },
+      "platform": {
+        "status": "Pass",
+        "terminal": true,
+        "visible_cases": [
+          {
+            "testcase_id": "6ad9a82a3ff2fef7e80ca54e",
+            "time": 4.666666666666667,
+            "precision_ratio": 1,
+            "testcase_status": "Pass"
+          },
+          {
+            "testcase_id": "6ad9a82a3ff2fef7e80ca552",
+            "time": 4.63,
+            "precision_ratio": 1,
+            "testcase_status": "Pass"
+          },
+          {
+            "testcase_id": "6ad9a82a3ff2fef7e80ca556",
+            "time": 11.823333333333334,
+            "precision_ratio": 1,
+            "testcase_status": "Pass"
+          },
+          {
+            "testcase_id": "6ad9a82a3ff2fef7e80ca55a",
+            "time": 4.683333333333334,
+            "precision_ratio": 1,
+            "testcase_status": "Pass"
+          },
+          {
+            "testcase_id": "6ad9a82a3ff2fef7e80ca55e",
+            "time": 11.996666666666666,
+            "precision_ratio": 1,
+            "testcase_status": "Pass"
+          }
+        ]
+      },
+      "ranking": {
+        "binding": "matched",
+        "score": 51.53,
+        "rank": 45,
+        "rank_total": 343,
+        "submission_object_id": "6af7eeff6bd0f9be3743be22",
+        "observed_at": "2026-11-14T05:27:04.554Z"
+      },
+      "source_record_sha256": "271ce1dd7fb1ac9b5135fb92d2ce28e1c5e7a7f7df5ac69b130b686ce752cdde"
+    }
+  ]
+}

@@ -1,2 +1,4 @@
 ConcatD/op_host/* -text
 ConcatD/op_kernel/* -text
+LayerNormV3/op_host/* -text
+LayerNormV3/op_kernel/* -text

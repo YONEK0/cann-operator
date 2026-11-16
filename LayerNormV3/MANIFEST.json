@@ -1,0 +1,61 @@
+{
+  "schema_version": "operator-source-manifest/v1",
+  "operator": "LayerNormV3",
+  "version": "BQ",
+  "selection_basis": "Highest confirmed platform score among the archived LayerNormV3 candidates at export time; ranking is a historical snapshot.",
+  "highest_observed_platform_result": {
+    "submission_id": 1324157,
+    "submission_object_id": "6af785686bd0f9be374542ad",
+    "status": "Pass",
+    "score": 51.77,
+    "rank": 46,
+    "rank_total": 340,
+    "snapshot_observed_at": "2026-11-13T21:56:28.040Z"
+  },
+  "latest_confirmed_result": {
+    "submission_id": 1330239,
+    "submission_object_id": "6af7eeff6bd0f9be3743be22",
+    "status": "Pass",
+    "score": 51.53,
+    "rank": 45,
+    "rank_total": 343,
+    "snapshot_observed_at": "2026-11-14T05:27:04.554Z"
+  },
+  "files": [
+    {
+      "path": "op_host/layer_norm_v3_def.cpp",
+      "bytes": 2634,
+      "sha256": "ffa903f70f34c2e37f146636e8bcce148dcbbda4bb4c759b67cf75ea482564ad"
+    },
+    {
+      "path": "op_host/layer_norm_v3_infershape.cpp",
+      "bytes": 2024,
+      "sha256": "30dfe04aeb8430251648a4e7b2d26fee2d5b317da4eda8bd320411a15db29e16"
+    },
+    {
+      "path": "op_host/layer_norm_v3_tiling.cpp",
+      "bytes": 14703,
+      "sha256": "ab27416cadb4cabfd98f57caee238707420633a164c9139bbaf447c8873041a7"
+    },
+    {
+      "path": "op_kernel/layer_norm_v3_tiling_data.h",
+      "bytes": 2533,
+      "sha256": "11ece6362c621d4b38a27da6022342f51cd971949861cf1e88aa7d8b6fad0078"
+    },
+    {
+      "path": "op_kernel/layer_norm_v3_tiling_key.h",
+      "bytes": 1311,
+      "sha256": "764e64dbb99b22c6e8b3a70213ff690e149a0ca149bd6dcba89035c0539495ab"
+    },
+    {
+      "path": "op_kernel/layer_norm_v3.cpp",
+      "bytes": 3039,
+      "sha256": "146609fb3b378935c4e6b6e869f4f89c6352c0f46055acb9cd0ab07395003bc4"
+    },
+    {
+      "path": "op_kernel/layer_norm_v3.h",
+      "bytes": 52159,
+      "sha256": "e14a2f07def9c89f8ef0b4e390b6ba678b07ff448e16c5117820029050b7fc5b"
+    }
+  ]
+}
