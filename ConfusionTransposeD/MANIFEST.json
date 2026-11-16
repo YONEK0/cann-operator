@@ -1,0 +1,76 @@
+{
+  "schema_version": "operator-source-manifest/v1",
+  "operator": "ConfusionTransposeD",
+  "version": "v81 r9",
+  "selection_basis": "Highest observed score among archived submission-bound platform results; not an assertion of stable superiority on all inputs.",
+  "platform_submission_id": 1297679,
+  "platform_submission_object_id": "6af59c9f6bd0f9be376e6ceb",
+  "platform_status": "Pass",
+  "platform_score": 69.58,
+  "platform_rank": 33,
+  "platform_total_teams": 550,
+  "submitted_at_platform": "2026/11/12 19:01:51",
+  "visible_points": 5,
+  "visible_precision_ratios": [1, 1, 1, 1, 1],
+  "visible_sum_us": 20.227,
+  "source_archive": "confusiontransposed-20261112-v81-r9-seven.zip",
+  "source_archive_sha256": "51D03702195A60A46D56391B2CEBCD6C5A518AB5F8572C2C92BF4B141DEEEE6E",
+  "repeat_submission": {
+    "submission_id": 1298012,
+    "submission_object_id": "6af5a1eb6bd0f9be377a77c2",
+    "status": "Pass",
+    "score": 67.43,
+    "rank": 42,
+    "total_teams": 550,
+    "submitted_at_platform": "2026/11/12 19:24:27"
+  },
+  "files": [
+    {
+      "bytes": 2987,
+      "path": "op_host/confusion_transpose_d_def.cpp",
+      "sha256": "d85c3ef446c9d173a11880bb3fb9319f120efbe44ba2f5334833201715ed5a25"
+    },
+    {
+      "bytes": 2735,
+      "path": "op_host/confusion_transpose_d_infershape.cpp",
+      "sha256": "e00b2eb8d877e9fff4c7024173c188327ec676335e32035fc81edbd6250e8b61"
+    },
+    {
+      "bytes": 32471,
+      "path": "op_host/confusion_transpose_d_tiling.cpp",
+      "sha256": "916c2b78db625a52f93691ba69bc5c7b9606bbdd4d029989dd059159c0d5404a"
+    },
+    {
+      "bytes": 4661,
+      "path": "op_kernel/confusion_transpose_d.cpp",
+      "sha256": "98562ccf27f94d845b2d774dc176366c8a547c7b4cbf6828ae0d1b3ace4b1600"
+    },
+    {
+      "bytes": 57846,
+      "path": "op_kernel/confusion_transpose_d.h",
+      "sha256": "e1a4eef5739adc5059c278cf0a651ff1896b3810a1278abe57d840de8d4f54e2"
+    },
+    {
+      "bytes": 14688,
+      "path": "op_kernel/confusion_transpose_d_tiling_data.h",
+      "sha256": "1b72f4e7e71c5cd09e26fd4dee1e31e42e9352428448c583e02512bf2db5eed6"
+    },
+    {
+      "bytes": 1866,
+      "path": "op_kernel/confusion_transpose_d_tiling_key.h",
+      "sha256": "1c232291aa8ac521158824d18bb44c42af293a8c77b69ee4b77ab7b231d9c4ac"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "evidence/submission-1297679-v81-r9.json",
+      "bytes": 2927,
+      "sha256": "2d2771159b05f2a5c71983d89bbbed75915c9fce9ea1e4d9dbe137318cf70b54"
+    },
+    {
+      "path": "evidence/submission-1298012-v81-r9-repeat.json",
+      "bytes": 3106,
+      "sha256": "9ab7fd611a5d792810c53acf43932c1e6d136800086bf7c7516622fc7e59b847"
+    }
+  ]
+}
