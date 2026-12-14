@@ -9,7 +9,7 @@
 ```text
 QuantUpdateScatter/
 ├── README.md            ← 本文件（文档）
-├── versions/V1923096/     ← 该版本算子源文件（16 个）
+├── versions/V1923096/     ← 该版本完整工程（40 个文件，含七文件）
 │   ├── op_host/
 │   ├── op_kernel/
 │   ├── MANIFEST.json
