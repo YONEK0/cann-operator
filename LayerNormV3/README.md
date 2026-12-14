@@ -1,30 +1,42 @@
-# LayerNormV3 — BQ
+# LayerNormV3
 
-本目录将 LayerNormV3 与仓库中的其他算子分开保存，包含已确认平台成绩最高的 BQ 源码快照。
+平台历史最高分观测对应的版本：**V1887260**（73.77 分，第 7 名）。
 
-## 平台记录
+分数来自外部公开榜的提交级记录，绑定平台提交号，非当前实时排名，也不代表在所有输入上稳定最优。
 
-| 项目 | 归档值 |
-|---|---|
-| 候选版本 | BQ |
-| 最高已记录得分 | 51.77 |
-| 最高分提交 | 1324157 / `6af785686bd0f9be374542ad` |
-| 最高分榜单快照 | 46/340，2026-11-14 05:56:28.040，Asia/Shanghai |
-| 最近确认的同版本提交 | 1330239 / `6af7eeff6bd0f9be3743be22` |
-| 最近确认的榜单快照 | Pass，51.53 分，45/343，2026-11-14 13:27:04.554，Asia/Shanghai |
-| 源码一致性 | 七个源码文件的字节数和 SHA256 与冻结候选一致；两条提测记录均绑定到对应提交对象 |
-
-分数和名次是各自快照时的历史记录。证据摘录见 [platform-results.json](evidence/platform-results.json)，源码清单见 [MANIFEST.json](MANIFEST.json)。原始结果记录保存在开发工作区的 `docs/ict-first-five/development/deliverables/LayerNormV3/ar-opt-20261114/continuous-20261114/`。
-
-## 文件与使用
+## 目录
 
 ```text
 LayerNormV3/
-├── op_host/
-├── op_kernel/
-├── MANIFEST.json
-└── evidence/
-    └── platform-results.json
+├── README.md            ← 本文件（文档）
+├── versions/V1887260/     ← 该版本算子源文件（16 个）
+│   ├── op_host/
+│   ├── op_kernel/
+│   ├── MANIFEST.json
+│   └── platform-result.json
+├── docs/version-selection.md   ← 版本取舍依据与全部提交分数
+└── probe/probe-results.json    ← 该题探针提交记录
 ```
 
-这里仅包含比赛允许替换的七个 Host / Kernel 源文件，不含原工程的构建脚本、只读模板或 SDK，不是独立构建工程。按原相对路径将 `op_host/` 与 `op_kernel/` 中的文件放入 LayerNormV3 比赛工程。
+## 平台记录
+
+| 项目 | 值 |
+|---|---|
+| 算子 | LayerNormV3 |
+| 版本 | V1887260 |
+| 提交号 | 1887260 |
+| 提交对象 ID | `6b1b1d4685ad43bbe000d189` |
+| 提交时间 | 2026-12-10 21:44:38 UTC |
+| 平台整体状态 | Pass |
+| 得分 | 73.77 |
+| 当次排名 | 7 |
+
+## 文件与使用
+
+源文件位于 `versions/V1887260/`，保持原工程的 `op_host/`、`op_kernel/` 相对路径，可直接替换到算子工程对应目录。逐文件字节数与 SHA256 见该目录 `MANIFEST.json`。
+
+## 说明
+
+- 本目录只放该题得分最高的正式版本；低分候选与探针提交不在此目录。
+- 平台只公开 5 个可见用例，其余 45 个隐藏点的输入、耗时与精度不公开。
+- 平台整体 Pass 只代表该次提交通过，不代表全量正确性验收。

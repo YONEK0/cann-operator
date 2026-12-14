@@ -1,0 +1,33 @@
+{
+  "operator": "PadV3Grad",
+  "version": "V1924295",
+  "platform_submission_id": 1924295,
+  "platform_submission_object_id": "6b1dcf4a85ad43bbe05e8b31",
+  "platform_score": 80.54,
+  "platform_rank": 4,
+  "submitted_at": "2026-12-12T22:48:42.049Z",
+  "platform_status": "Pass",
+  "public_testcases": [
+    {
+      "time_us": 3.88,
+      "best_time_us": 3.5033333333333334
+    },
+    {
+      "time_us": 3.8,
+      "best_time_us": 3.44
+    },
+    {
+      "time_us": 3.83,
+      "best_time_us": 3.526666666666667
+    },
+    {
+      "time_us": 3.82,
+      "best_time_us": 3.6101666666666667
+    },
+    {
+      "time_us": 4.02,
+      "best_time_us": 3.6
+    }
+  ],
+  "note": "分数为外部榜提交级记录；平台自身不返回单次总分。"
+}

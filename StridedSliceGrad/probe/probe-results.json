@@ -1,0 +1,60 @@
+{
+  "operator": "StridedSliceGrad",
+  "rule": "公开 5 点最高耗时 >=1000us 判为探针（ms 级延迟）",
+  "probe_submissions": [
+    {
+      "submission_id": 1869768,
+      "reason": "ms_probe",
+      "max_public_time_us": 1460.01,
+      "note": "非探针，公开 5 点明显退化，已从版本集剔除"
+    },
+    {
+      "submission_id": 1869797,
+      "reason": "degraded",
+      "max_public_time_us": 20.5,
+      "note": "非探针，公开 5 点明显退化，已从版本集剔除"
+    },
+    {
+      "submission_id": 1869818,
+      "reason": "ms_probe",
+      "max_public_time_us": 1459.5,
+      "note": "非探针，公开 5 点明显退化，已从版本集剔除"
+    },
+    {
+      "submission_id": 1869871,
+      "reason": "degraded",
+      "max_public_time_us": 19.88,
+      "note": "非探针，公开 5 点明显退化，已从版本集剔除"
+    },
+    {
+      "submission_id": 1869905,
+      "reason": "ms_probe",
+      "max_public_time_us": 1459.38,
+      "note": "非探针，公开 5 点明显退化，已从版本集剔除"
+    },
+    {
+      "submission_id": 1869931,
+      "reason": "ms_probe",
+      "max_public_time_us": 1459.33,
+      "note": "非探针，公开 5 点明显退化，已从版本集剔除"
+    },
+    {
+      "submission_id": 1870975,
+      "reason": "ms_probe",
+      "max_public_time_us": 1459.18,
+      "note": "非探针，公开 5 点明显退化，已从版本集剔除"
+    },
+    {
+      "submission_id": 1870995,
+      "reason": "degraded",
+      "max_public_time_us": 19.6,
+      "note": "非探针，公开 5 点明显退化，已从版本集剔除"
+    },
+    {
+      "submission_id": 1871029,
+      "reason": "ms_probe",
+      "max_public_time_us": 1458.98,
+      "note": "非探针，公开 5 点明显退化，已从版本集剔除"
+    }
+  ]
+}

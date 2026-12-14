@@ -1,0 +1,33 @@
+{
+  "operator": "CTCLossV2",
+  "version": "V1866996",
+  "platform_submission_id": 1866996,
+  "platform_submission_object_id": "6b197aa885ad43bbe0cf835c",
+  "platform_score": 67.21,
+  "platform_rank": 15,
+  "submitted_at": "2026-12-09T15:58:32.584Z",
+  "platform_status": "Pass",
+  "public_testcases": [
+    {
+      "time_us": 5.38,
+      "best_time_us": 4.133333333333334
+    },
+    {
+      "time_us": 4.52,
+      "best_time_us": 3.7835
+    },
+    {
+      "time_us": 4.56,
+      "best_time_us": 3.7
+    },
+    {
+      "time_us": 4.88,
+      "best_time_us": 4.116666666666666
+    },
+    {
+      "time_us": 4.96,
+      "best_time_us": 4.000166666666667
+    }
+  ],
+  "note": "分数为外部榜提交级记录；平台自身不返回单次总分。"
+}

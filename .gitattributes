@@ -1,10 +1,2 @@
-ConcatD/op_host/* -text
-ConcatD/op_kernel/* -text
-LayerNormV3/op_host/* -text
-LayerNormV3/op_kernel/* -text
-MultilabelMarginLoss/op_host/* -text
-MultilabelMarginLoss/op_kernel/* -text
-PadV3Grad/op_host/* -text
-PadV3Grad/op_kernel/* -text
-CTCLossV2/V129/op_host/* -text
-CTCLossV2/V129/op_kernel/* -text
+# 源码保持原样（LF），不做行尾转换；SHA256 与 MANIFEST 对应
+* -text

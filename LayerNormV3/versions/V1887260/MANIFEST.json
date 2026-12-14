@@ -1,0 +1,204 @@
+{
+  "schema_version": "operator-source-manifest/v1",
+  "operator": "LayerNormV3",
+  "version": "V1887260",
+  "platform_submission_id": 1887260,
+  "platform_score": 73.77,
+  "source_files": [
+    {
+      "path": "CMakeLists.txt",
+      "bytes": 859,
+      "sha256": "29928898cfb8617a545cc6bb0b744ef78b9a7464f825928515697c4dbc285589"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1495,
+      "sha256": "7f9bf3a841a3988ffb551f5ad168d00abc24e8f043be996c856d06c9d508e1a4"
+    },
+    {
+      "path": "build.sh",
+      "bytes": 4660,
+      "sha256": "2196eda8286d1e576d95b938138036e7842bdf0632f61592fb6b0b2ce91cc06b"
+    },
+    {
+      "path": "examples/CMakeLists.txt",
+      "bytes": 704,
+      "sha256": "ee72aac5c44d744393d595079fd0aba06b0246670e82dc02791bef09db644383"
+    },
+    {
+      "path": "examples/run.sh",
+      "bytes": 746,
+      "sha256": "08ade365c73f2f873569139b52e94fcf135ef12c863e3a8ca7b73ab3addaf620"
+    },
+    {
+      "path": "examples/sample_support.h",
+      "bytes": 3051,
+      "sha256": "3af9ffac518aac44ec947fbc9fbbe947d68a6c53a080f28b7f926037fbb8e31e"
+    },
+    {
+      "path": "examples/test_aclnn_layer_norm_v3.cpp",
+      "bytes": 2183,
+      "sha256": "e845be5e716096a48bc54110537752b639263f99f055a1c3072cca80cf08a70a"
+    },
+    {
+      "path": "op_host/CMakeLists.txt",
+      "bytes": 3609,
+      "sha256": "1de444d1f669aabeb63b73b636b64a1532d74d7e056956150ba1465073aed96b"
+    },
+    {
+      "path": "op_host/layer_norm_v3_def.cpp",
+      "bytes": 3152,
+      "sha256": "97fb323f6ab97ef65e11b941e98e5592e5ffb194244adc3d87be3623ad745a47"
+    },
+    {
+      "path": "op_host/layer_norm_v3_infershape.cpp",
+      "bytes": 9607,
+      "sha256": "e244d8fe631acbcc0b4091de714ecf4e94788745ddbecd3478a3e0e2352024bf"
+    },
+    {
+      "path": "op_host/layer_norm_v3_tiling.cpp",
+      "bytes": 47201,
+      "sha256": "8f78f9cb978837f59818b89921216fee180a23d7539b621f8a524fd57c0513da"
+    },
+    {
+      "path": "op_kernel/CMakeLists.txt",
+      "bytes": 377,
+      "sha256": "803fb189cb5bb83c1003e43e7df99db42fc838fa53ea8f0fce9dc6ccd3561d6b"
+    },
+    {
+      "path": "op_kernel/layer_norm_v3.cpp",
+      "bytes": 2553,
+      "sha256": "1e1f1279a90c25e25d162e681ef3e12367e5b75a39c9d2bd5373652faa152096"
+    },
+    {
+      "path": "op_kernel/layer_norm_v3.h",
+      "bytes": 61619,
+      "sha256": "105d69f7c4cc1c2ef1b19b2f4c26e6d7d091adc33c94483ddf0dd3f13f491bfd"
+    },
+    {
+      "path": "op_kernel/layer_norm_v3_tiling_data.h",
+      "bytes": 1317,
+      "sha256": "8bcbc028a7f0f9c5b4b50f7ef5d811e8f2f2badc70183e393d56e66dfbb78504"
+    },
+    {
+      "path": "op_kernel/layer_norm_v3_tiling_key.h",
+      "bytes": 758,
+      "sha256": "5c42516e801572928816968df2126fb1e23d5ee835b095547bad8091c8aef249"
+    },
+    {
+      "path": "platform-result.json",
+      "bytes": 761,
+      "sha256": "40c6d5ba42930d53f5f28d776fb4816c8f38d05e2024006dc30afc7bcf261a81"
+    },
+    {
+      "path": "samples/case.json",
+      "bytes": 2604,
+      "sha256": "805377e005b544676c816e9957d1d77a11d6f3f3b398cd26db7291553b1f9d2d"
+    },
+    {
+      "path": "samples/reference.py",
+      "bytes": 3136,
+      "sha256": "8eb2894b4857745cb1c1adb3395f7b5f800fc46e06a081bf5f4999247aa3ace1"
+    },
+    {
+      "path": "samples/sample.py",
+      "bytes": 3742,
+      "sha256": "5520ca63e157d06f1ef5f26a1a284e4c2e643f2e466b0cd5bc3f4365b618520b"
+    },
+    {
+      "path": "tests/ut/CMakeLists.txt",
+      "bytes": 2239,
+      "sha256": "cbb7bdce0f689fe449cb1a9edbbe99def9c5565bf796adf78134a7f6604eee50"
+    },
+    {
+      "path": "tests/ut/cmake/BuildGoogleTest.cmake",
+      "bytes": 662,
+      "sha256": "51270daff5b349ce5f21f73e18d0b561f179541864158cafdef440ac7f81de93"
+    },
+    {
+      "path": "tests/ut/common/any_value.h",
+      "bytes": 3093,
+      "sha256": "94c3bc4b66b984c67565fa140a780154fc2423ee37164397590fc08dc57d07ca"
+    },
+    {
+      "path": "tests/ut/common/infershape_case_executor.cpp",
+      "bytes": 10151,
+      "sha256": "daa97c41fc64e205aa845f9cf248401d945424bc10da5893c286a87cb1a2866f"
+    },
+    {
+      "path": "tests/ut/common/infershape_case_executor.h",
+      "bytes": 473,
+      "sha256": "94b126cff506fe0340a887c135685b7ac2e3779cf20b1fcdf496e50924474423"
+    },
+    {
+      "path": "tests/ut/common/infershape_context_faker.cpp",
+      "bytes": 1469,
+      "sha256": "98e57a09b514b9473c712e3df49b74278519b4b433c0c70ef8fc07f09390bd94"
+    },
+    {
+      "path": "tests/ut/common/infershape_context_faker.h",
+      "bytes": 5293,
+      "sha256": "9acca6cc6c3078fc4734a6d5ca12a65c2db1af5664b0371793f89cd2bb0b4415"
+    },
+    {
+      "path": "tests/ut/common/tiling_case_executor.cpp",
+      "bytes": 44090,
+      "sha256": "c3e1fbc6c8bbd9ac4e1e4816e114a93ebf4bf226c13d051971cb4b1f86494516"
+    },
+    {
+      "path": "tests/ut/common/tiling_case_executor.h",
+      "bytes": 1119,
+      "sha256": "3046db4183f72778f3a4162617fde703d613dc9d7b5fbcbadf9cb45357ee4e5c"
+    },
+    {
+      "path": "tests/ut/common/tiling_context_faker.cpp",
+      "bytes": 2046,
+      "sha256": "62f60bb4fc01448dbe88383c0e383a9446c95b3ca3662cb1b41a16e4c4a5d192"
+    },
+    {
+      "path": "tests/ut/common/tiling_context_faker.h",
+      "bytes": 7386,
+      "sha256": "32fdc0c5bf68133fb37482413ae24dd3c0bda2cf314e9607fc6d8e174fc36ef3"
+    },
+    {
+      "path": "tests/ut/op_host/CMakeLists.txt",
+      "bytes": 2594,
+      "sha256": "34d05091d7c97f6c3e7157129d1d34ba91223883b14cb8de68b56a6fd69acee9"
+    },
+    {
+      "path": "tests/ut/op_host/test_layer_norm_v3_tiling.cpp",
+      "bytes": 4335,
+      "sha256": "6498068ebfc85462dad2a7c7316d7d4e6ebcbede85ca074fbc4a751686c008cc"
+    },
+    {
+      "path": "tests/ut/op_host/test_op_host_main.cpp",
+      "bytes": 1689,
+      "sha256": "e58ae15100a6fdf4133340dabbb292714aa5ed8c1d17799331abe2cd75c02ef9"
+    },
+    {
+      "path": "tests/ut/op_kernel/CMakeLists.txt",
+      "bytes": 3034,
+      "sha256": "e8fb4a7dba2ad29664fd4c064072c6dfe850f1d78ec28e0620889aa5f5e1d599"
+    },
+    {
+      "path": "tests/ut/op_kernel/layer_norm_v3_data/README.md",
+      "bytes": 97,
+      "sha256": "ffd9bb0b039727b52ed5ea3df627fb669ccd53b6752297d93bc8de786f76a934"
+    },
+    {
+      "path": "tests/ut/op_kernel/layer_norm_v3_tiling.h",
+      "bytes": 1037,
+      "sha256": "46316d3da5fe068b8a8b747ac75c37c19d78797f3512ba3cec0006b0e8087a43"
+    },
+    {
+      "path": "tests/ut/op_kernel/test_layer_norm_v3.cpp",
+      "bytes": 4773,
+      "sha256": "3b6e50fe390c0a0b49805ea80485d3a34ef2c213c49655ae9211819f5880ef14"
+    },
+    {
+      "path": "tests/ut/run.sh",
+      "bytes": 827,
+      "sha256": "a0a7d5c2f53d46838ae984cd054df1647ee9eed2283905bfec4e6d9fe64ca026"
+    }
+  ]
+}

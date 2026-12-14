@@ -1,0 +1,25 @@
+#ifndef CONCAT_D_TILING_KEY_H
+#define CONCAT_D_TILING_KEY_H
+#include "ascendc/host_api/tiling/template_argument.h"
+
+// Page-0 hot ordering: 5 hottest MICRO leaves (82%+ hid + 5/5 vis) sit contiguously in 0..6.7 KiB!
+#define CONCATD_TPL_SCH_MODE_MICRO_ALIGNED    0
+#define CONCATD_TPL_SCH_MODE_MICRO_UNAL_1D_2  1
+#define CONCATD_TPL_SCH_MODE_MICRO_UNAL_1D_N  2
+#define CONCATD_TPL_SCH_MODE_MICRO_UNAL_2D_G4 3
+#define CONCATD_TPL_SCH_MODE_MICRO_UNAL_2D_G2 4
+#define CONCATD_TPL_SCH_MODE_MICRO_UNAL_2D_G1 5
+#define CONCATD_TPL_SCH_MODE_MICRO_UNAL_2D_O  6
+#define CONCATD_TPL_SCH_MODE_SPECIAL          7
+#define CONCATD_TPL_SCH_MODE_FLAT             8
+#define CONCATD_TPL_SCH_MODE_ALIGN_PACK       9
+#define CONCATD_TPL_SCH_MODE_ROWS             10
+#define CONCATD_TPL_SCH_MODE_GATHER4B         11
+#define CONCATD_TPL_SCH_MODE_GATHER2B         12
+#define CONCATD_TPL_SCH_MODE_GATHER1B         13
+
+ASCENDC_TPL_ARGS_DECL(ConcatD,
+    ASCENDC_TPL_UINT_DECL(schMode, 4, ASCENDC_TPL_UI_LIST, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13));
+ASCENDC_TPL_SEL(ASCENDC_TPL_ARGS_SEL(
+    ASCENDC_TPL_UINT_SEL(schMode, ASCENDC_TPL_UI_LIST, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13)));
+#endif

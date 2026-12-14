@@ -1,14 +1,29 @@
 # CANN Operators
 
-按算子名称分目录保存实现及对应的版本、文件指纹和评测记录。
+按算子分目录保存平台成绩最好的实现版本、版本取舍依据与探针结果。
 
-| 算子 | 版本 | 已归档平台成绩 | 说明 |
-|---|---|---:|---|
-| [ConcatD](ConcatD/README.md) | J98r1 | 55.60 | 已归档并绑定实际提交的历史成绩 |
-| [ConfusionTransposeD](ConfusionTransposeD/README.md) | v81 r9 | 69.58 | 历史最高单次记录；同码复提有波动，详见算子目录 |
-| [CTCLossV2](CTCLossV2/README.md) | V129 | 55.50 | 保存快照中的最高单次分；末次 V129 快照为 53.89 / 第 35 名 |
-| [LayerNormV3](LayerNormV3/README.md) | BQ | 51.77 | 已确认候选中的最高历史成绩；同版本后续快照为 51.53 |
-| [MultilabelMarginLoss](MultilabelMarginLoss/README.md) | V59 (R31) | 36.21 | 历史最高分已绑定提交；不是当前榜单绑定版本 |
-| [PadV3Grad](PadV3Grad/README.md) | V81 | 37.74 | 平台绑定快照第 50/328 名；记录见算子目录 |
+同一个算子目录内三类内容分开：`versions/` 放算子源文件、`docs/` 放文档、`probe/` 放探针结果。
 
-新增算子使用独立的算子名称目录；各目录内保留原工程的 Host / Kernel 相对路径。
+| 算子 | 保留版本 | 平台分数 | 排名 | 提交时间(UTC) | 探针提交 | 文档 |
+|---|---|---:|---:|---|---:|---|
+| [ConcatD](ConcatD/README.md) | V1924687 | 82.22 | 5 | 2026-12-13 | 0 | [取舍依据](ConcatD/docs/version-selection.md) |
+| [ConfusionTransposeD](ConfusionTransposeD/README.md) | V1924060 | 75.79 | 31 | 2026-12-12 | 0 | [取舍依据](ConfusionTransposeD/docs/version-selection.md) |
+| [CTCLossV2](CTCLossV2/README.md) | V1866996 | 67.21 | 15 | 2026-12-09 | 0 | [取舍依据](CTCLossV2/docs/version-selection.md) |
+| [LayerNormV3](LayerNormV3/README.md) | V1887260 | 73.77 | 7 | 2026-12-10 | 0 | [取舍依据](LayerNormV3/docs/version-selection.md) |
+| [MultilabelMarginLoss](MultilabelMarginLoss/README.md) | V1924265 | 61.71 | 10 | 2026-12-12 | 0 | [取舍依据](MultilabelMarginLoss/docs/version-selection.md) |
+| [PadV3Grad](PadV3Grad/README.md) | V1924295 | 80.54 | 4 | 2026-12-12 | 0 | [取舍依据](PadV3Grad/docs/version-selection.md) |
+| [QuantUpdateScatter](QuantUpdateScatter/README.md) | V1923096 | 84.08 | 25 | 2026-12-12 | 0 | [取舍依据](QuantUpdateScatter/docs/version-selection.md) |
+| [StridedSliceGrad](StridedSliceGrad/README.md) | V1923460 | 68.88 | 39 | 2026-12-12 | 9 | [取舍依据](StridedSliceGrad/docs/version-selection.md) |
+| [SyncBatchNormGatherStats](SyncBatchNormGatherStats/README.md) | V1869602 | 85.26 | 5 | 2026-12-09 | 0 | [取舍依据](SyncBatchNormGatherStats/docs/version-selection.md) |
+
+## 数据来源与限制
+
+- 账号 YYA18923745912（队伍 TriSpark），2026-12-14 导出，共 121 次提交、9 道题。
+- 平台接口不返回单次提交总分：提交列表无该字段，`/api/submissions/<id>` 的 50 点 `result[]` 中隐藏点 score 恒为 0，榜单只保留队伍最新一行。
+- 分数取自外部公开榜 `ict-ops-board` 的提交级记录（prevScore→score），按平台 `create_time` 对齐。
+- 每题只保留得分最高的正式版本；探针提交（公开点出现 ms 级延迟）与明显退化版本已剔除，只留记录。
+- 平台只有 5 个可见用例；Pass 与分数均不构成全量正确性验收。
+
+## 重新生成
+
+`MANIFEST.json` 记录每个版本的逐文件 SHA256，可直接校验。

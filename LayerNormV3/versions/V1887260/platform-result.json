@@ -1,0 +1,33 @@
+{
+  "operator": "LayerNormV3",
+  "version": "V1887260",
+  "platform_submission_id": 1887260,
+  "platform_submission_object_id": "6b1b1d4685ad43bbe000d189",
+  "platform_score": 73.77,
+  "platform_rank": 7,
+  "submitted_at": "2026-12-10T21:44:38.331Z",
+  "platform_status": "Pass",
+  "public_testcases": [
+    {
+      "time_us": 4,
+      "best_time_us": 3.6366666666666667
+    },
+    {
+      "time_us": 3.9,
+      "best_time_us": 3.5833333333333335
+    },
+    {
+      "time_us": 5.77,
+      "best_time_us": 4.943333333333333
+    },
+    {
+      "time_us": 4.01,
+      "best_time_us": 3.6066666666666665
+    },
+    {
+      "time_us": 5.72,
+      "best_time_us": 4.96
+    }
+  ],
+  "note": "分数为外部榜提交级记录；平台自身不返回单次总分。"
+}

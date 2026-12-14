@@ -1,0 +1,33 @@
+{
+  "operator": "ConcatD",
+  "version": "V1924687",
+  "platform_submission_id": 1924687,
+  "platform_submission_object_id": "6b1de42785ad43bbe093cf7e",
+  "platform_score": 82.22,
+  "platform_rank": 5,
+  "submitted_at": "2026-12-13T00:17:43.953Z",
+  "platform_status": "Pass",
+  "public_testcases": [
+    {
+      "time_us": 3.86,
+      "best_time_us": 3.4168333333333334
+    },
+    {
+      "time_us": 3.77,
+      "best_time_us": 3.49
+    },
+    {
+      "time_us": 4.04,
+      "best_time_us": 3.6933333333333334
+    },
+    {
+      "time_us": 3.78,
+      "best_time_us": 3.5035
+    },
+    {
+      "time_us": 3.77,
+      "best_time_us": 3.48
+    }
+  ],
+  "note": "分数为外部榜提交级记录；平台自身不返回单次总分。"
+}

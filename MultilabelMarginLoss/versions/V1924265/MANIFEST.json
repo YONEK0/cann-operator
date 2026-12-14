@@ -1,0 +1,204 @@
+{
+  "schema_version": "operator-source-manifest/v1",
+  "operator": "MultilabelMarginLoss",
+  "version": "V1924265",
+  "platform_submission_id": 1924265,
+  "platform_score": 61.71,
+  "source_files": [
+    {
+      "path": "CMakeLists.txt",
+      "bytes": 877,
+      "sha256": "63e64f53f66c9c7f87af1eb9a7ffa9e24b2b3e4ea89c2b6a11748de5f1ed7f76"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1495,
+      "sha256": "7f9bf3a841a3988ffb551f5ad168d00abc24e8f043be996c856d06c9d508e1a4"
+    },
+    {
+      "path": "build.sh",
+      "bytes": 4669,
+      "sha256": "dac80276a3298f4a16f9e6824cec3d18d82650ba0116a229133a881a00dfa262"
+    },
+    {
+      "path": "examples/CMakeLists.txt",
+      "bytes": 731,
+      "sha256": "dfe9d2a6eeb1389a5f7f1141886f40018169f9572a966f08aceace4020bf2e33"
+    },
+    {
+      "path": "examples/run.sh",
+      "bytes": 764,
+      "sha256": "9177683b39512b4259641a4ad097500202f8f0c9c515cfa01c782e30a6f2856e"
+    },
+    {
+      "path": "examples/sample_support.h",
+      "bytes": 3051,
+      "sha256": "3af9ffac518aac44ec947fbc9fbbe947d68a6c53a080f28b7f926037fbb8e31e"
+    },
+    {
+      "path": "examples/test_aclnn_multilabel_margin_loss.cpp",
+      "bytes": 1786,
+      "sha256": "0c119e6841a5737ba91177511eb3157e4fe1ff205715d265997f610126afb248"
+    },
+    {
+      "path": "op_host/CMakeLists.txt",
+      "bytes": 3609,
+      "sha256": "1de444d1f669aabeb63b73b636b64a1532d74d7e056956150ba1465073aed96b"
+    },
+    {
+      "path": "op_host/multilabel_margin_loss_def.cpp",
+      "bytes": 1691,
+      "sha256": "a24cf1d7b0d7194474466732f00224b3500dec659bf517d22f4c813ccd0eacfa"
+    },
+    {
+      "path": "op_host/multilabel_margin_loss_infershape.cpp",
+      "bytes": 1207,
+      "sha256": "0842d124ab234b6f02b7ef259f8269fec50234e2ee855d0d1f2621be1ebb8cb4"
+    },
+    {
+      "path": "op_host/multilabel_margin_loss_tiling.cpp",
+      "bytes": 21753,
+      "sha256": "44f201dd1fd36c92ede7b44ad95d7d45cd4d3e99ce7650aff884b08cf8a5214f"
+    },
+    {
+      "path": "op_kernel/CMakeLists.txt",
+      "bytes": 377,
+      "sha256": "803fb189cb5bb83c1003e43e7df99db42fc838fa53ea8f0fce9dc6ccd3561d6b"
+    },
+    {
+      "path": "op_kernel/multilabel_margin_loss.cpp",
+      "bytes": 1905,
+      "sha256": "4a18ee4fec9990bb9be1d051d26ca869335758b0548872cc1642dd456711a00b"
+    },
+    {
+      "path": "op_kernel/multilabel_margin_loss.h",
+      "bytes": 419290,
+      "sha256": "1402a8504311eb35b17edab782fe58b03fc1b74efe14389d2f1808f2596f379f"
+    },
+    {
+      "path": "op_kernel/multilabel_margin_loss_tiling_data.h",
+      "bytes": 838,
+      "sha256": "9a2047abe67e4fc7baea705dfbacad7cab91821d710acc152bbd580032d3f3d1"
+    },
+    {
+      "path": "op_kernel/multilabel_margin_loss_tiling_key.h",
+      "bytes": 1389,
+      "sha256": "fedd474dc7064161acc233ee356c1d00657cfeb8c69230fa09282215be2e90c6"
+    },
+    {
+      "path": "platform-result.json",
+      "bytes": 760,
+      "sha256": "83ab10e884dea5d7db48c8d15c818b96eb935787b0f06c7e086a3153f3af4488"
+    },
+    {
+      "path": "samples/case.json",
+      "bytes": 1677,
+      "sha256": "06eb3fb073d76406c352a6d929095c07256e508cfe94d050d8199262d62695fe"
+    },
+    {
+      "path": "samples/reference.py",
+      "bytes": 4189,
+      "sha256": "0df28aadf45f5229ed8bd80c05d18fb1add71e41d005e3a29bb34b8a0d287bcc"
+    },
+    {
+      "path": "samples/sample.py",
+      "bytes": 3677,
+      "sha256": "8e2195aff5cd5b998a879a9735ec582c2142dadbbc2ee26e498dff449714d6a4"
+    },
+    {
+      "path": "tests/ut/CMakeLists.txt",
+      "bytes": 2212,
+      "sha256": "87d2f282003da472fa475cbea2c95a197c53eeee9850dbdef29924a49acb5cca"
+    },
+    {
+      "path": "tests/ut/cmake/BuildGoogleTest.cmake",
+      "bytes": 662,
+      "sha256": "51270daff5b349ce5f21f73e18d0b561f179541864158cafdef440ac7f81de93"
+    },
+    {
+      "path": "tests/ut/common/any_value.h",
+      "bytes": 3093,
+      "sha256": "94c3bc4b66b984c67565fa140a780154fc2423ee37164397590fc08dc57d07ca"
+    },
+    {
+      "path": "tests/ut/common/infershape_case_executor.cpp",
+      "bytes": 10151,
+      "sha256": "daa97c41fc64e205aa845f9cf248401d945424bc10da5893c286a87cb1a2866f"
+    },
+    {
+      "path": "tests/ut/common/infershape_case_executor.h",
+      "bytes": 473,
+      "sha256": "94b126cff506fe0340a887c135685b7ac2e3779cf20b1fcdf496e50924474423"
+    },
+    {
+      "path": "tests/ut/common/infershape_context_faker.cpp",
+      "bytes": 1469,
+      "sha256": "98e57a09b514b9473c712e3df49b74278519b4b433c0c70ef8fc07f09390bd94"
+    },
+    {
+      "path": "tests/ut/common/infershape_context_faker.h",
+      "bytes": 5293,
+      "sha256": "9acca6cc6c3078fc4734a6d5ca12a65c2db1af5664b0371793f89cd2bb0b4415"
+    },
+    {
+      "path": "tests/ut/common/tiling_case_executor.cpp",
+      "bytes": 44090,
+      "sha256": "c3e1fbc6c8bbd9ac4e1e4816e114a93ebf4bf226c13d051971cb4b1f86494516"
+    },
+    {
+      "path": "tests/ut/common/tiling_case_executor.h",
+      "bytes": 1119,
+      "sha256": "3046db4183f72778f3a4162617fde703d613dc9d7b5fbcbadf9cb45357ee4e5c"
+    },
+    {
+      "path": "tests/ut/common/tiling_context_faker.cpp",
+      "bytes": 2046,
+      "sha256": "62f60bb4fc01448dbe88383c0e383a9446c95b3ca3662cb1b41a16e4c4a5d192"
+    },
+    {
+      "path": "tests/ut/common/tiling_context_faker.h",
+      "bytes": 7386,
+      "sha256": "32fdc0c5bf68133fb37482413ae24dd3c0bda2cf314e9607fc6d8e174fc36ef3"
+    },
+    {
+      "path": "tests/ut/op_host/CMakeLists.txt",
+      "bytes": 2603,
+      "sha256": "4e385994c050536f3395646c9293001fba82dbe75d332f2706c66f8490b73598"
+    },
+    {
+      "path": "tests/ut/op_host/test_multilabel_margin_loss_tiling.cpp",
+      "bytes": 3792,
+      "sha256": "2663e6536307acf3f809f530ffecec4b6c6aa609acd3d320f93f393125f47504"
+    },
+    {
+      "path": "tests/ut/op_host/test_op_host_main.cpp",
+      "bytes": 1698,
+      "sha256": "047eb496446f8d01f416e4966a234477c18ebe938916728c856d4770ebf4e04a"
+    },
+    {
+      "path": "tests/ut/op_kernel/CMakeLists.txt",
+      "bytes": 3043,
+      "sha256": "53d33fbc30d7035af35461db4deed51d34d3d91e90fe3b5a6a8000f0901d48a3"
+    },
+    {
+      "path": "tests/ut/op_kernel/multilabel_margin_loss_data/README.md",
+      "bytes": 97,
+      "sha256": "ffd9bb0b039727b52ed5ea3df627fb669ccd53b6752297d93bc8de786f76a934"
+    },
+    {
+      "path": "tests/ut/op_kernel/multilabel_margin_loss_tiling.h",
+      "bytes": 1109,
+      "sha256": "d8b00b926853b948a4fc26526c2b39ef9c55ab571b2034a4acf3b4cb2fd8ffac"
+    },
+    {
+      "path": "tests/ut/op_kernel/test_multilabel_margin_loss.cpp",
+      "bytes": 4238,
+      "sha256": "b5909e8f196fc614e6c38705865d44f09c4fdfbe498476a5bcf4803c8e85c6ca"
+    },
+    {
+      "path": "tests/ut/run.sh",
+      "bytes": 872,
+      "sha256": "0fa7d4687e91cb77f0d28d749dfa158ab0dfdb7ad23a6b3b45fbdfb0d96be17f"
+    }
+  ]
+}

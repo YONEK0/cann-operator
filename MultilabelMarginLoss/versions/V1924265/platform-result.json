@@ -1,0 +1,33 @@
+{
+  "operator": "MultilabelMarginLoss",
+  "version": "V1924265",
+  "platform_submission_id": 1924265,
+  "platform_submission_object_id": "6b1dcdc585ad43bbe05a9891",
+  "platform_score": 61.71,
+  "platform_rank": 10,
+  "submitted_at": "2026-12-12T22:42:13.938Z",
+  "platform_status": "Pass",
+  "public_testcases": [
+    {
+      "time_us": 4.33,
+      "best_time_us": 3.756666666666667
+    },
+    {
+      "time_us": 4.17,
+      "best_time_us": 3.677
+    },
+    {
+      "time_us": 4.25,
+      "best_time_us": 3.8168333333333333
+    },
+    {
+      "time_us": 4.2,
+      "best_time_us": 3.7603333333333335
+    },
+    {
+      "time_us": 4.4,
+      "best_time_us": 3.81
+    }
+  ],
+  "note": "分数为外部榜提交级记录；平台自身不返回单次总分。"
+}

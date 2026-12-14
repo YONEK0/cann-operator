@@ -1,0 +1,33 @@
+{
+  "operator": "SyncBatchNormGatherStats",
+  "version": "V1869602",
+  "platform_submission_id": 1869602,
+  "platform_submission_object_id": "6b19a8c885ad43bbe06cda13",
+  "platform_score": 85.26,
+  "platform_rank": 5,
+  "submitted_at": "2026-12-09T19:15:21.044Z",
+  "platform_status": "Pass",
+  "public_testcases": [
+    {
+      "time_us": 3.81,
+      "best_time_us": 3.550333333333333
+    },
+    {
+      "time_us": 3.74,
+      "best_time_us": 3.6066666666666665
+    },
+    {
+      "time_us": 3.77,
+      "best_time_us": 3.5566666666666666
+    },
+    {
+      "time_us": 3.71,
+      "best_time_us": 3.5766666666666667
+    },
+    {
+      "time_us": 3.85,
+      "best_time_us": 3.5833333333333335
+    }
+  ],
+  "note": "分数为外部榜提交级记录；平台自身不返回单次总分。"
+}

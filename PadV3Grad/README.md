@@ -1,30 +1,42 @@
-# PadV3Grad — V81
+# PadV3Grad
 
-本目录归档平台单次成绩最高且与实际提交绑定的 V81 候选，只包含赛题允许替换的七个源文件、SHA256 清单和结果依据。
+平台历史最高分观测对应的版本：**V1924295**（80.54 分，第 4 名）。
+
+分数来自外部公开榜的提交级记录，绑定平台提交号，非当前实时排名，也不代表在所有输入上稳定最优。
+
+## 目录
+
+```text
+PadV3Grad/
+├── README.md            ← 本文件（文档）
+├── versions/V1924295/     ← 该版本算子源文件（16 个）
+│   ├── op_host/
+│   ├── op_kernel/
+│   ├── MANIFEST.json
+│   └── platform-result.json
+├── docs/version-selection.md   ← 版本取舍依据与全部提交分数
+└── probe/probe-results.json    ← 该题探针提交记录
+```
 
 ## 平台记录
 
-| 项目 | 归档值 |
+| 项目 | 值 |
 |---|---|
-| 候选版本 | V81 |
-| 提交号 | 1340265 |
-| 提交对象 ID | 6af899fc6bd0f9be37897d09 |
+| 算子 | PadV3Grad |
+| 版本 | V1924295 |
+| 提交号 | 1924295 |
+| 提交对象 ID | `6b1dcf4a85ad43bbe05e8b31` |
+| 提交时间 | 2026-12-12 22:48:42 UTC |
 | 平台整体状态 | Pass |
-| 得分 | 37.74 |
-| 当次排名 | 第 50/328 名 |
-| 榜单快照时间 | 2026-11-15 01:31:40.281，Asia/Shanghai |
-| 内容一致性 | 提交回收记录 L1–L4 均为 matched；七个可编辑文件 SHA256 与冻结候选一致 |
-
-结果摘录见 [平台结果记录](evidence/platform-result.json)，七个文件的字节数和 SHA256 见 [MANIFEST.json](MANIFEST.json)。榜单名次是提交时的历史快照，不代表当前实时排名。
-
-平台整体返回 Pass，五个可见点均 Pass。其余 45 个隐藏点仅显示 Hidden，未公开逐点输入、耗时或精度，不能据此声称完整掌握隐藏覆盖。
+| 得分 | 80.54 |
+| 当次排名 | 4 |
 
 ## 文件与使用
 
-PadV3Grad/
-- op_host/：pad_v3_grad_def.cpp、pad_v3_grad_infershape.cpp、pad_v3_grad_tiling.cpp
-- op_kernel/：pad_v3_grad.cpp、pad_v3_grad.h、pad_v3_grad_tiling_data.h、pad_v3_grad_tiling_key.h
-- MANIFEST.json：七文件字节数及 SHA256
-- evidence/platform-result.json：脱敏后的平台结果摘录
+源文件位于 `versions/V1924295/`，保持原工程的 `op_host/`、`op_kernel/` 相对路径，可直接替换到算子工程对应目录。逐文件字节数与 SHA256 见该目录 `MANIFEST.json`。
 
-将七个源文件按上述相对路径复制到 PadV3Grad 原始工程中；CMake、构建脚本、样例及测试继续使用原工程文件。本目录只归档可替换源文件，不是独立构建工程。本次未重新编译或运行设备测试。
+## 说明
+
+- 本目录只放该题得分最高的正式版本；低分候选与探针提交不在此目录。
+- 平台只公开 5 个可见用例，其余 45 个隐藏点的输入、耗时与精度不公开。
+- 平台整体 Pass 只代表该次提交通过，不代表全量正确性验收。

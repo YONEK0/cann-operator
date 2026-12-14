@@ -1,0 +1,5 @@
+{
+  "operator": "PadV3Grad",
+  "rule": "公开 5 点最高耗时 >=1000us 判为探针（ms 级延迟）",
+  "probe_submissions": []
+}

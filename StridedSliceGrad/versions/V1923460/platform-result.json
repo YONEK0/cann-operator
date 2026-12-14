@@ -1,0 +1,33 @@
+{
+  "operator": "StridedSliceGrad",
+  "version": "V1923460",
+  "platform_submission_id": 1923460,
+  "platform_submission_object_id": "6b1daaf885ad43bbe0fcb7d9",
+  "platform_score": 68.88,
+  "platform_rank": 39,
+  "submitted_at": "2026-12-12T20:13:44.495Z",
+  "platform_status": "Pass",
+  "public_testcases": [
+    {
+      "time_us": 4.09,
+      "best_time_us": 3.6971666666666665
+    },
+    {
+      "time_us": 3.83,
+      "best_time_us": 3.5166666666666666
+    },
+    {
+      "time_us": 3.53,
+      "best_time_us": 3.31
+    },
+    {
+      "time_us": 3.81,
+      "best_time_us": 3.5036666666666667
+    },
+    {
+      "time_us": 3.85,
+      "best_time_us": 3.4766666666666666
+    }
+  ],
+  "note": "分数为外部榜提交级记录；平台自身不返回单次总分。"
+}

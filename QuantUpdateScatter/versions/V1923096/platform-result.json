@@ -1,0 +1,33 @@
+{
+  "operator": "QuantUpdateScatter",
+  "version": "V1923096",
+  "platform_submission_id": 1923096,
+  "platform_submission_object_id": "6b1da1f285ad43bbe0df3ce0",
+  "platform_score": 84.08,
+  "platform_rank": 25,
+  "submitted_at": "2026-12-12T19:35:14.299Z",
+  "platform_status": "Pass",
+  "public_testcases": [
+    {
+      "time_us": 3.76,
+      "best_time_us": 3.3701666666666665
+    },
+    {
+      "time_us": 3.94,
+      "best_time_us": 3.6201666666666665
+    },
+    {
+      "time_us": 4.06,
+      "best_time_us": 3.683333333333333
+    },
+    {
+      "time_us": 3.82,
+      "best_time_us": 3.4936666666666665
+    },
+    {
+      "time_us": 4.13,
+      "best_time_us": 3.75
+    }
+  ],
+  "note": "分数为外部榜提交级记录；平台自身不返回单次总分。"
+}
