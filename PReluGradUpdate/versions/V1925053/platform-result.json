@@ -1,0 +1,33 @@
+{
+  "operator": "PReluGradUpdate",
+  "version": "V1925053",
+  "platform_submission_id": 1925053,
+  "platform_submission_object_id": "6b1df3d085ad43bbe0bd2a69",
+  "platform_score": 76.24,
+  "platform_rank": 36,
+  "submitted_at": "2026-12-13T01:24:32.871Z",
+  "platform_status": "Pass",
+  "public_testcases": [
+    {
+      "time_us": 4.070166666666666,
+      "best_time_us": 3.5268333333333333
+    },
+    {
+      "time_us": 4.117,
+      "best_time_us": 3.5268333333333333
+    },
+    {
+      "time_us": 3.8968333333333334,
+      "best_time_us": 3.56
+    },
+    {
+      "time_us": 4.1235,
+      "best_time_us": 3.4768333333333334
+    },
+    {
+      "time_us": 4.133666666666667,
+      "best_time_us": 3.466666666666667
+    }
+  ],
+  "note": "分数为外部榜提交级记录；平台自身不返回单次总分。"
+}

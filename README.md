@@ -12,13 +12,15 @@
 | [LayerNormV3](LayerNormV3/README.md) | V1887260 | 73.77 | 7 | 2026-12-10 | 0 | [取舍依据](LayerNormV3/docs/version-selection.md) |
 | [MultilabelMarginLoss](MultilabelMarginLoss/README.md) | V1924265 | 61.71 | 10 | 2026-12-12 | 0 | [取舍依据](MultilabelMarginLoss/docs/version-selection.md) |
 | [PadV3Grad](PadV3Grad/README.md) | V1924295 | 80.54 | 4 | 2026-12-12 | 0 | [取舍依据](PadV3Grad/docs/version-selection.md) |
+| [PReluGradUpdate](PReluGradUpdate/README.md) | V1925053 | 76.24 | 36 | 2026-12-13 | 3 | [取舍依据](PReluGradUpdate/docs/version-selection.md) |
 | [QuantUpdateScatter](QuantUpdateScatter/README.md) | V1923096 | 84.08 | 25 | 2026-12-12 | 0 | [取舍依据](QuantUpdateScatter/docs/version-selection.md) |
 | [StridedSliceGrad](StridedSliceGrad/README.md) | V1923460 | 68.88 | 39 | 2026-12-12 | 9 | [取舍依据](StridedSliceGrad/docs/version-selection.md) |
 | [SyncBatchNormGatherStats](SyncBatchNormGatherStats/README.md) | V1869602 | 85.26 | 5 | 2026-12-09 | 0 | [取舍依据](SyncBatchNormGatherStats/docs/version-selection.md) |
 
 ## 数据来源与限制
 
-- 账号 YYA18923745912（队伍 TriSpark），2026-12-14 导出，共 121 次提交、9 道题。
+- 账号 YYA18923745912（队伍 TriSpark），2026-12-14 导出，共 121 次提交、覆盖 9 道题。
+- 第 10 题 PReluGradUpdate 该账号未提交，版本取自队伍另一账号 Larow（同队），已在该目录注明。
 - 平台接口不返回单次提交总分：提交列表无该字段，`/api/submissions/<id>` 的 50 点 `result[]` 中隐藏点 score 恒为 0，榜单只保留队伍最新一行。
 - 分数取自外部公开榜 `ict-ops-board` 的提交级记录（prevScore→score），按平台 `create_time` 对齐。
 - 每题只保留得分最高的正式版本；探针提交（公开点出现 ms 级延迟）与明显退化版本已剔除，只留记录。

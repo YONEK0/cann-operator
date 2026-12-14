@@ -1,6 +1,6 @@
 {
   "schema_version": "cann-operator-release/v1",
-  "source": "CANNJudge account YYA18923745912 (team TriSpark), exported 2026-12-14",
+  "source": "CANNJudge 账号 YYA18923745912（队伍 TriSpark）+ Larow（PReluGradUpdate），2026-12-14 导出",
   "note": "平台不返回单次提交总分；分数取自外部榜 ict-ops-board 提交级 prevScore→score，按 create_time 对齐。",
   "operators": [
     {
@@ -1845,6 +1845,211 @@
           "path": "tests/ut/run.sh",
           "bytes": 902,
           "sha256": "a274c68e68106013e8123cedba26851d0a9245b230bbd10b00316ec15094f793"
+        }
+      ]
+    },
+    {
+      "operator": "PReluGradUpdate",
+      "dir": "PReluGradUpdate",
+      "version": "V1925053",
+      "platform_submission_id": 1925053,
+      "platform_score": 76.24,
+      "platform_rank": 36,
+      "files": [
+        {
+          "path": "CMakeLists.txt",
+          "bytes": 869,
+          "sha256": "85103159ac84fce4fe67ad82fe5ba2f6974a9f28d8205f138bbb9212079deb90"
+        },
+        {
+          "path": "README.md",
+          "bytes": 1495,
+          "sha256": "7f9bf3a841a3988ffb551f5ad168d00abc24e8f043be996c856d06c9d508e1a4"
+        },
+        {
+          "path": "build.sh",
+          "bytes": 4665,
+          "sha256": "f7dcb013694c59e8ef8cb8713919f0c0919c941df16ef8c468b69e4d5a5cbb3c"
+        },
+        {
+          "path": "examples/CMakeLists.txt",
+          "bytes": 719,
+          "sha256": "ee4f416c5ff131568142e7e9187c9c8d6c94bdee4e8992cea45500fa8e2b2309"
+        },
+        {
+          "path": "examples/run.sh",
+          "bytes": 756,
+          "sha256": "11b8d3fff5f5d6d98536e80a1e64bc8292328bb759a49f9219a3b94c080b63aa"
+        },
+        {
+          "path": "examples/sample_support.h",
+          "bytes": 3051,
+          "sha256": "3af9ffac518aac44ec947fbc9fbbe947d68a6c53a080f28b7f926037fbb8e31e"
+        },
+        {
+          "path": "examples/test_aclnn_p_relu_grad_update.cpp",
+          "bytes": 1854,
+          "sha256": "aad97eab6aa435bddbfa8c3e424a02159dd4c6a9e1571f3d071c5f1aa82058e4"
+        },
+        {
+          "path": "op_host/CMakeLists.txt",
+          "bytes": 3609,
+          "sha256": "1de444d1f669aabeb63b73b636b64a1532d74d7e056956150ba1465073aed96b"
+        },
+        {
+          "path": "op_host/p_relu_grad_update_def.cpp",
+          "bytes": 1739,
+          "sha256": "de335bd881af82168f15fac8198e763c0fe9ed809c87f749b8d50f04099f3bcb"
+        },
+        {
+          "path": "op_host/p_relu_grad_update_infershape.cpp",
+          "bytes": 1113,
+          "sha256": "616c5b2c35f976a73a177cf1497c0adfdd04d0071adff57dc7c9b8d533d3d8db"
+        },
+        {
+          "path": "op_host/p_relu_grad_update_tiling.cpp",
+          "bytes": 17600,
+          "sha256": "542fa348773d5f0aee2ac0eae5b69fa71617511aa9a75bfdf7a80a476a9b1f7f"
+        },
+        {
+          "path": "op_kernel/CMakeLists.txt",
+          "bytes": 377,
+          "sha256": "803fb189cb5bb83c1003e43e7df99db42fc838fa53ea8f0fce9dc6ccd3561d6b"
+        },
+        {
+          "path": "op_kernel/p_relu_grad_update.cpp",
+          "bytes": 1711,
+          "sha256": "f6a60b4d9219e69b5227ae332f2cd01835f22264a056c7623b4583484ffb0ba7"
+        },
+        {
+          "path": "op_kernel/p_relu_grad_update.h",
+          "bytes": 88655,
+          "sha256": "d3efc86ba85fa2a357f7c88804664ebba663ffa9f731e608c00092a91c3e0c61"
+        },
+        {
+          "path": "op_kernel/p_relu_grad_update_tiling_data.h",
+          "bytes": 2014,
+          "sha256": "a64c3992ae816d50e24a1e4aab48599bbaba7f39244e0e3f21de4841eb5a3e77"
+        },
+        {
+          "path": "op_kernel/p_relu_grad_update_tiling_key.h",
+          "bytes": 2250,
+          "sha256": "c29abfa50f713e8d0564a566bc9dcda55ee67e2198ec79b6d4e5352596393f88"
+        },
+        {
+          "path": "platform-result.json",
+          "bytes": 813,
+          "sha256": "7052ff0d343d462635d3f1d74079fa5f335c1b38cc5f0477bb50d09ed3944ad6"
+        },
+        {
+          "path": "samples/case.json",
+          "bytes": 2185,
+          "sha256": "3e80ef774455fad621b320312f935d4a1ad4733e12ce5aa9a60d67dc3aa43315"
+        },
+        {
+          "path": "samples/reference.py",
+          "bytes": 2965,
+          "sha256": "fe44f69b6e181031a349e25a8da18a06d3cee8913f6b7692c512f7fa28972028"
+        },
+        {
+          "path": "samples/sample.py",
+          "bytes": 3606,
+          "sha256": "f8b63b30a32b450576e93d2e4fbecb7fd5e4b177de2027cdaf781c957c217a7b"
+        },
+        {
+          "path": "tests/ut/CMakeLists.txt",
+          "bytes": 2234,
+          "sha256": "40dcb7f41a7c8997a91b9e65da428bb15ca9b11ce00f1b11381949d3a9407a56"
+        },
+        {
+          "path": "tests/ut/cmake/BuildGoogleTest.cmake",
+          "bytes": 662,
+          "sha256": "51270daff5b349ce5f21f73e18d0b561f179541864158cafdef440ac7f81de93"
+        },
+        {
+          "path": "tests/ut/common/any_value.h",
+          "bytes": 3093,
+          "sha256": "94c3bc4b66b984c67565fa140a780154fc2423ee37164397590fc08dc57d07ca"
+        },
+        {
+          "path": "tests/ut/common/infershape_case_executor.cpp",
+          "bytes": 10151,
+          "sha256": "daa97c41fc64e205aa845f9cf248401d945424bc10da5893c286a87cb1a2866f"
+        },
+        {
+          "path": "tests/ut/common/infershape_case_executor.h",
+          "bytes": 473,
+          "sha256": "94b126cff506fe0340a887c135685b7ac2e3779cf20b1fcdf496e50924474423"
+        },
+        {
+          "path": "tests/ut/common/infershape_context_faker.cpp",
+          "bytes": 1469,
+          "sha256": "98e57a09b514b9473c712e3df49b74278519b4b433c0c70ef8fc07f09390bd94"
+        },
+        {
+          "path": "tests/ut/common/infershape_context_faker.h",
+          "bytes": 5293,
+          "sha256": "9acca6cc6c3078fc4734a6d5ca12a65c2db1af5664b0371793f89cd2bb0b4415"
+        },
+        {
+          "path": "tests/ut/common/tiling_case_executor.cpp",
+          "bytes": 44090,
+          "sha256": "c3e1fbc6c8bbd9ac4e1e4816e114a93ebf4bf226c13d051971cb4b1f86494516"
+        },
+        {
+          "path": "tests/ut/common/tiling_case_executor.h",
+          "bytes": 1119,
+          "sha256": "3046db4183f72778f3a4162617fde703d613dc9d7b5fbcbadf9cb45357ee4e5c"
+        },
+        {
+          "path": "tests/ut/common/tiling_context_faker.cpp",
+          "bytes": 2046,
+          "sha256": "62f60bb4fc01448dbe88383c0e383a9446c95b3ca3662cb1b41a16e4c4a5d192"
+        },
+        {
+          "path": "tests/ut/common/tiling_context_faker.h",
+          "bytes": 7386,
+          "sha256": "32fdc0c5bf68133fb37482413ae24dd3c0bda2cf314e9607fc6d8e174fc36ef3"
+        },
+        {
+          "path": "tests/ut/op_host/CMakeLists.txt",
+          "bytes": 2599,
+          "sha256": "d1cac3f47a77496540876eb5c79aecb57b46a1353b6e8aa359c2104284bbe44b"
+        },
+        {
+          "path": "tests/ut/op_host/test_op_host_main.cpp",
+          "bytes": 1694,
+          "sha256": "63fd175be4db9c9adcf8652db640451103bc536b18ca5c0bc489139346c7a998"
+        },
+        {
+          "path": "tests/ut/op_host/test_p_relu_grad_update_tiling.cpp",
+          "bytes": 3917,
+          "sha256": "76ae4f6ccd614460d8d0635eaa3b768ee2fe07eb64b832b272749476d33bdf03"
+        },
+        {
+          "path": "tests/ut/op_kernel/CMakeLists.txt",
+          "bytes": 3039,
+          "sha256": "4be89a8f04bbc30a58034aec988c99f1b2dbf3965dd0e9570201c69a23f28492"
+        },
+        {
+          "path": "tests/ut/op_kernel/p_relu_grad_update_data/README.md",
+          "bytes": 97,
+          "sha256": "ffd9bb0b039727b52ed5ea3df627fb669ccd53b6752297d93bc8de786f76a934"
+        },
+        {
+          "path": "tests/ut/op_kernel/p_relu_grad_update_tiling.h",
+          "bytes": 1071,
+          "sha256": "8289b95c12f3fa81197cbd7640662c839061151fecf66d1f57ab2ebf1ae7310d"
+        },
+        {
+          "path": "tests/ut/op_kernel/test_p_relu_grad_update.cpp",
+          "bytes": 4584,
+          "sha256": "1063919d320eb9a1b323b902d5165588ceb0d3da3bd4fb3d20c392e448572a73"
+        },
+        {
+          "path": "tests/ut/run.sh",
+          "bytes": 852,
+          "sha256": "08529ac59892bf6d4e7bf6c817741904bf1f1aeb35138989a342a91dd07e5347"
         }
       ]
     }

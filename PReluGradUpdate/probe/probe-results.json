@@ -1,0 +1,43 @@
+{
+  "operator": "PReluGradUpdate",
+  "rule": "公开 5 点最高耗时 >=1000us 判为探针（ms 级延迟）",
+  "probe_submissions": [
+    {
+      "submission_id": 1925131,
+      "object_id": "6b1df5f585ad43bbe0c2fb5f",
+      "create_time": "2026-12-13T01:33:41.962Z",
+      "status": "Wrong Answer",
+      "max_public_time_us": 3.52,
+      "public_times_us": [
+        3.52
+      ],
+      "note": "探针：仅 1 个公开点返回耗时，其余公开点无耗时"
+    },
+    {
+      "submission_id": 1924998,
+      "object_id": "6b1df21385ad43bbe0b8665f",
+      "create_time": "2026-12-13T01:17:07.769Z",
+      "status": "Wrong Answer",
+      "max_public_time_us": 3.62,
+      "public_times_us": [
+        3.62
+      ],
+      "note": "探针：仅 1 个公开点返回耗时，其余公开点无耗时"
+    },
+    {
+      "submission_id": 1924958,
+      "object_id": "6b1df08085ad43bbe0b41d1f",
+      "create_time": "2026-12-13T01:10:24.422Z",
+      "status": "Pass",
+      "max_public_time_us": 3.9633333333333334,
+      "public_times_us": [
+        3.9166666666666665,
+        3.8466666666666667,
+        3.9633333333333334,
+        3.9433333333333334,
+        3.8766666666666665
+      ],
+      "note": "探针：仅 1 个公开点返回耗时，其余公开点无耗时"
+    }
+  ]
+}
