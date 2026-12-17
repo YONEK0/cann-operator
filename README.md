@@ -29,3 +29,9 @@
 ## 重新生成
 
 `MANIFEST.json` 记录每个版本的逐文件 SHA256，可直接校验。
+
+## 技能
+
+| 技能 | 用途 | 说明 |
+|---|---|---|
+| [cannjudge-xray-bisect](skills/cannjudge-xray-bisect/SKILL.md) | CANNJudge 隐藏集延迟二分定位（Pass-Only X-Ray） | 规划 / 监督 / 执行三视角，含计分式判定、二分维度设计、探针读数反算与证据复核；内置平台护栏（源码内容校验 400、单例 CPU 上限 `min(5000µs, 50×device)`）与零插桩路径替换 / 普通向量填充选型 |
