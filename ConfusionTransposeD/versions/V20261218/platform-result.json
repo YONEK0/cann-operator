@@ -1,0 +1,33 @@
+{
+  "operator": "ConfusionTransposeD",
+  "version": "V20261218",
+  "platform_submission_id": null,
+  "platform_submission_object_id": null,
+  "platform_score": 73.27,
+  "platform_rank": 33,
+  "submitted_at": "2026-12-18T12:14:28.338Z",
+  "platform_status": "Pass",
+  "public_testcases": [
+    {
+      "time_us": 3.787,
+      "best_time_us": null
+    },
+    {
+      "time_us": 3.553,
+      "best_time_us": null
+    },
+    {
+      "time_us": 3.577,
+      "best_time_us": null
+    },
+    {
+      "time_us": 3.643,
+      "best_time_us": null
+    },
+    {
+      "time_us": 3.607,
+      "best_time_us": null
+    }
+  ],
+  "note": "分数为外部榜提交级记录；平台自身不返回单次总分。提交号/对象ID 因跨账号不可查而留空。"
+}
